@@ -2,7 +2,7 @@
 
 A modern, responsive coaching institute website for **APEX ACADEMY** (Mumbai), focused on **IIT-JEE (Main & Advanced), NEET-UG, MHT-CET, and Std. XI–XII Science (HSC & CBSE)**.
 
-> **Concept Project by Smritora** — All student progress slots, sample faculty profiles, demo testimonials, study resources, and Mumbai centre contact details are illustrative placeholders ready to be replaced with verified institute data before live launch.
+> **Concept Project by ** — All student progress slots, sample faculty profiles, demo testimonials, study resources, and Mumbai centre contact details are illustrative placeholders ready to be replaced with verified institute data before live launch.
 
 ## Tech Stack
 
