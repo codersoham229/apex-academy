@@ -1,26 +1,75 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --apex-navy: #14213D;
+  --apex-navy-deep: #0E172B;
+  --apex-royal: #2455A4;
+  --apex-royal-hover: #1B4282;
+  --apex-royal-tint: #EDF3FC;
+  --apex-saffron: #F2A541;
+  --apex-saffron-hover: #E0932E;
+  --apex-saffron-tint: #FDF4E6;
+  --apex-offwhite: #F8F7F3;
+  --apex-white: #FFFFFF;
+  --apex-ink: #202938;
+  --apex-slate: #4F5B6D;
+  --apex-border: #E5E2DA;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-navy: var(--apex-navy);
+  --color-navy-deep: var(--apex-navy-deep);
+  --color-royal: var(--apex-royal);
+  --color-royal-hover: var(--apex-royal-hover);
+  --color-royal-tint: var(--apex-royal-tint);
+  --color-saffron: var(--apex-saffron);
+  --color-saffron-hover: var(--apex-saffron-hover);
+  --color-saffron-tint: var(--apex-saffron-tint);
+  --color-offwhite: var(--apex-offwhite);
+  --color-ink: var(--apex-ink);
+  --color-slate: var(--apex-slate);
+  --color-hairline: var(--apex-border);
+  --font-sans: 'Inter Variable', system-ui, -apple-system, sans-serif;
+  --font-display: 'Plus Jakarta Sans Variable', 'Inter Variable', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal-block {
+    opacity: 1 !important;
+    transform: none !important;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--apex-white);
+  color: var(--apex-ink);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+:focus-visible {
+  outline: 2px solid var(--apex-royal);
+  outline-offset: 2px;
 }
